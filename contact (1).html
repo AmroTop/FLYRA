@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FLYRA — Contact & Task Intake Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-grid">
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="brand-logo">
+          <span class="logo-wing" aria-hidden="true">&#10148;</span>
+          <span class="brand-text">FLYRA</span>
+        </div>
+
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <ul>
+            <li><a href="index.html"><span class="nav-icon" aria-hidden="true">&#8962;</span> Home</a></li>
+            <li><a href="health.html"><span class="nav-icon" aria-hidden="true">&#9829;</span> Health</a></li>
+            <li><a href="education.html"><span class="nav-icon" aria-hidden="true">&#127891;</span> Education</a></li>
+            <li><a href="work.html"><span class="nav-icon" aria-hidden="true">&#128188;</span> Work</a></li>
+            <li><a href="money.html"><span class="nav-icon" aria-hidden="true">&#128176;</span> Money</a></li>
+            <li class="nav-separator" aria-hidden="true"></li>
+            <li><a href="contact.html" class="active"><span class="nav-icon" aria-hidden="true">&#9993;</span> Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="motivation-card">
+        <p class="star-icon" aria-hidden="true">&#9733;</p>
+        <h3>You're doing great!</h3>
+        <p>Small steps create big changes.</p>
+        <div class="mountain-peaks" aria-hidden="true">&#9968;</div>
+      </div>
+    </aside>
+
+    <div class="content-column">
+      <div class="top-bar">
+        <div class="search-bar">
+          <span aria-hidden="true">&#128269;</span>
+          <span>Search help topics or task templates...</span>
+        </div>
+
+        <div class="user-controls">
+          <span class="icon-circle" title="Reminders Active">&#128276;</span>
+          <span class="avatar-circle">JD</span>
+        </div>
+      </div>
+
+      <header class="domain-banner banner-contact">
+        <div>
+          <span class="domain-badge">Task Planner &amp; Feedback</span>
+          <h1 class="domain-heading"><span aria-hidden="true">&#9993;</span> Contact &amp; Task Intake</h1>
+          <p class="domain-intro">Submit a new life-domain task request or send feedback directly to the FLYRA team.</p>
+        </div>
+        <a href="index.html" class="btn-outline">&larr; Back to Dashboard</a>
+      </header>
+
+      <main>
+        <section class="panel form-panel" aria-label="Contact and Task Submission Form">
+          <h2 class="panel-title">Send a Message or Schedule a Task</h2>
+          <p class="panel-subtitle">Complete the fields below to log a reminder or share feedback about your dashboard.</p>
+
+          <form class="flyra-form" action="mailto:support@flyra-dashboard.example" method="post" enctype="text/plain">
+            <div class="form-row-grid">
+              <div class="form-group">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" name="full_name" placeholder="Jordan Davis" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email-address">Email Address</label>
+                <input type="email" id="email-address" name="email_address" placeholder="jordan@example.com" required />
+              </div>
+            </div>
+
+            <div class="form-row-grid">
+              <div class="form-group">
+                <label for="life-domain">Life Domain</label>
+                <select id="life-domain" name="life_domain">
+                  <option value="health">Health (Workouts, Sleep, Worry-Time)</option>
+                  <option value="education">Education (College, Study, Skills)</option>
+                  <option value="work">Work (Job Schedule, Applications, Marketing)</option>
+                  <option value="money">Money (Budgeting, Debt Payoff, Investing)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="work-mode">Focus Mode</label>
+                <select id="work-mode" name="work_mode">
+                  <option value="deep-work">Deep Work (90 Minutes)</option>
+                  <option value="tiny-task">Tiny Task (Under 15 Minutes)</option>
+                  <option value="general-feedback">General Website Feedback</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row-grid">
+              <div class="form-group">
+                <label for="target-date">Target Due Date</label>
+                <input type="date" id="target-date" name="target_date" />
+              </div>
+
+              <div class="form-group">
+                <label for="priority-level">Priority Level</label>
+                <select id="priority-level" name="priority_level">
+                  <option value="high">High Priority</option>
+                  <option value="medium" selected="selected">Medium Priority</option>
+                  <option value="low">Low Priority</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="task-notes">Task Details or Website Feedback</label>
+              <textarea id="task-notes" name="task_notes" rows="5" placeholder="Describe your task goal, reminder schedule, or feedback..." required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-submit">Submit Form</button>
+              <button type="reset" class="btn-reset">Reset Form</button>
+            </div>
+          </form>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>&copy; 2026 FLYRA &mdash; Contact & Task Intake &bull; One Dashboard. Four Life Domains.</p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
