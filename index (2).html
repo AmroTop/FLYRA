@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FLYRA — One Dashboard. Four Life Domains.</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -118,6 +119,88 @@
           </article>
         </section>
 
+        <section class="panel mb-4" aria-label="Bootstrap Components">
+          <div class="table-top-bar">
+            <div>
+              <h2 class="panel-title">System Focus &amp; Framework Resources</h2>
+              <p class="panel-subtitle">Integrated Bootstrap components: Card Groups &amp; Accordion FAQ.</p>
+            </div>
+            <span class="count-pill">Bootstrap Components</span>
+          </div>
+
+          <div class="card-group mb-4">
+            <div class="card">
+              <img src="card-daily-habits.jpg" class="card-img-top" alt="Daily Habits and Wellness Focus" />
+              <div class="card-body">
+                <h5 class="card-title text-dark">Daily Habits &amp; Wellness</h5>
+                <p class="card-text text-secondary card-copy-text">Track daily physical workouts, sleep schedules, and mindful worry-time. Consistency across small actions builds long-term vitality.</p>
+              </div>
+              <div class="card-footer bg-white border-top-0">
+                <small class="text-muted">Updated Daily &bull; Health Domain</small>
+              </div>
+            </div>
+            <div class="card">
+              <img src="card-deep-study.jpg" class="card-img-top" alt="90-Minute Deep Study Sessions" />
+              <div class="card-body">
+                <h5 class="card-title text-dark">90-Min Deep Study Blocks</h5>
+                <p class="card-text text-secondary card-copy-text">Dedicated, distraction-free study blocks tailored for college coursework, web development coding, and technical assignments.</p>
+              </div>
+              <div class="card-footer bg-white border-top-0">
+                <small class="text-muted">Updated Weekly &bull; Education Domain</small>
+              </div>
+            </div>
+            <div class="card">
+              <img src="card-career-growth.jpg" class="card-img-top" alt="Career Goals and Projects" />
+              <div class="card-body">
+                <h5 class="card-title text-dark">Career Growth &amp; Projects</h5>
+                <p class="card-text text-secondary card-copy-text">Manage shift schedules, active job applications, and marketing tasks. Keep work priorities structured and actionable.</p>
+              </div>
+              <div class="card-footer bg-white border-top-0">
+                <small class="text-muted">Updated Regularly &bull; Work Domain</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion" id="flyraAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingOne">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                  How does FLYRA organize the 4 life domains?
+                </button>
+              </h2>
+              <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#flyraAccordion">
+                <div class="accordion-body text-secondary accordion-copy-text">
+                  FLYRA coordinates Health, Education, Work, and Money into a unified personal dashboard. Each domain features specialized focus pillars, targeted task counts, and customized tracking modes to help you achieve balanced progress across your life.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingTwo">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                  What is a 90-Minute Deep Study Block?
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#flyraAccordion">
+                <div class="accordion-body text-secondary accordion-copy-text">
+                  A 90-minute Deep Work session is an uninterrupted, high-concentration focus block designed for complex tasks such as coding practical assignments, writing research outlines, or reviewing coursework free from notifications or external distractions.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingThree">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                  How do I add or submit a new task?
+                </button>
+              </h2>
+              <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#flyraAccordion">
+                <div class="accordion-body text-secondary accordion-copy-text">
+                  Simply navigate to the Contact page using the sidebar menu or click any + Add Task button. Complete the task intake form with the title, domain, focus mode, and priority level, and submit to update your planner.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <section class="panel gallery-section" aria-label="Life Domains Visual Gallery">
           <div class="table-top-bar">
             <div>
@@ -205,5 +288,6 @@
       </footer>
     </div>
   </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
 </body>
 </html>
